@@ -1,0 +1,113 @@
+---
+alwaysApply: true
+---
+
+# Specification – Frontend Task Management App
+
+## 1. Goal
+The frontend serves as the user interface for all end users (individuals and teams).  
+It must be accessible on **web (desktop and mobile browsers)** and as a **mobile app (iOS, Android)**.  
+The application must be **responsive**, **intuitive**, and visually inspired by modern productivity apps (e.g. Todoist, Notion).  
+
+---
+
+## 2. Architecture
+- **Technologies**:  
+  - Web: React + Next.js  
+  - Mobile: React Native or Flutter  
+- **State Management**: Redux Toolkit or React Query  
+- **Routing**: Next.js (web), React Navigation (mobile)  
+- **Design System**: TailwindCSS or Material UI (theme support, dark/light mode)  
+
+---
+
+## 3. Views / Screens
+
+### 3.1 Authentication
+- Login: Email/password, OAuth (Google, Apple, GitHub)  
+- Registration: name, email, password  
+- Password reset  
+- Onboarding screen (introduction on first login)  
+
+### 3.2 Dashboard
+- **Today view**:  
+  - List of all tasks due today  
+  - Quick add input field (“Add a task…”)  
+- **Upcoming view**:  
+  - Calendar (7-day and monthly)  
+  - Filter by project  
+
+### 3.3 Projects
+- Project list with all projects (colors/icons)  
+- Project detail:  
+  - Task list (sortable by due date, priority, status)  
+  - Board view (Kanban: Open, In Progress, Done)  
+  - “Add task” button  
+
+### 3.4 Task Details
+- Drawer or fullscreen detail view  
+- Fields: title, description  
+- Due date (datepicker)  
+- Recurrence (daily, weekly, custom)  
+- Priority (P1–P4 with color codes)  
+- Project assignment  
+- Labels/tags  
+- Attachments  
+- Comments (for team version)  
+
+### 3.5 Labels & Filters
+- Label overview (tag list)  
+- Filter by label (#meeting etc.)  
+- Custom filters (e.g. “All P1 tasks due next week”)  
+
+### 3.6 Notifications
+- Notification center in header  
+- Push notifications (mobile)  
+
+### 3.7 Settings
+- User profile (name, avatar, timezone, language)  
+- Notification preferences (push, email)  
+- Appearance settings (dark/light mode, color theme)  
+
+---
+
+## 4. UI Components
+- Form elements: input, select, datepicker, checkbox, radio  
+- Navigation: top bar, sidebar, bottom navigation (mobile)  
+- Lists: task list with checkbox (done/undone)  
+- Cards: project card, task card (priority, due date)  
+- Dialogs: confirmation, forms  
+- Notifications: toasts, banners  
+- Drag & drop: tasks in board view  
+
+---
+
+## 5. UX Requirements
+- Responsive design (desktop, tablet, mobile)  
+- Mobile-first  
+- Quick add always available (floating action button)  
+- Keyboard shortcuts (web):  
+  - `q` = new task  
+  - `p` = new project  
+  - `t` = today view  
+
+---
+
+## 6. Non-functional Requirements
+- Each view loads in < 2 seconds  
+- Accessibility (WCAG 2.1 AA)  
+- Multilingual support (English, German at start)  
+- Consistent UI via design system  
+
+---
+
+## 7. Style Guide (Base)
+- Primary colors: neutral + project accent colors  
+- Icons: Lucide or Material Icons  
+- Typography: sans-serif (Roboto/Inter)  
+- Layout: whitespace-focused, minimalistic  
+
+
+# UI Library
+
+catalist ui kit is used for the project. the cocumentation can be found at https://catalyst.tailwindui.com/docs

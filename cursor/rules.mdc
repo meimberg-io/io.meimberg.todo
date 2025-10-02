@@ -1,0 +1,8 @@
+---
+alwaysApply: true
+---
+# Using Catalist UI Kit
+
+* The original catalist files keep untouched. No changes in these files.
+* If possible use the catalist components. Avoid too much individual styling. 
+* keep the original calatist files COMPLETELY untouched and separated in a dedicated directory. All own components keep in another directory
